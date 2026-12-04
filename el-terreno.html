@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Terreno Club · HAVN</title>
+<meta name="description" content="Redesign concept for HAVN's partner profile page: El Terreno Club, Palma.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="concept-bar">Redesign concept by Jenishai · not the live HAVN site</div>
+
+<header class="site-header">
+<div class="container">
+<a class="logo" href="index.html">HAVN</a>
+<input class="menu-toggle sr-only" type="checkbox" id="menu">
+<label class="menu-button" for="menu" aria-label="Open menu">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</label>
+<nav class="main-nav" aria-label="Main">
+<a href="#">Events</a>
+<a href="book.html">Passes</a>
+<a href="index.html" aria-current="page">Partners</a>
+<a href="#">Community</a>
+</nav>
+<div class="header-actions">
+<a class="port" href="#">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+Palma
+</a>
+<a class="login" href="#">Log in</a>
+<a class="btn btn-primary" href="book.html#join">Join free</a>
+</div>
+</div>
+</header>
+
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="index.html">Partners</a><span aria-hidden="true">/</span><a href="index.html">Palma</a><span aria-hidden="true">/</span><span aria-current="page">El Terreno Club</span>
+</nav>
+
+<section class="card profile-hero">
+<div class="cover-wrap"><img class="cover" src="assets/terreno-cover.jpg" alt="Aerial view of El Terreno Club's pool terrace and padel courts" fetchpriority="high"></div>
+<div class="hero-body">
+<div class="hero-logo"><img src="assets/terreno-logo.png" alt="El Terreno Club logo"></div>
+<div class="hero-text">
+<div class="chips">
+<span class="chip">Health &amp; Wellness</span>
+<span class="chip chip-outline">Hand-vetted HAVN partner</span>
+</div>
+<h1>El Terreno Club</h1>
+<p>Private club in Palma's historic El Terreno district · padel, pool terrace, restaurant</p>
+</div>
+<div class="hero-actions">
+<a class="btn btn-ghost" href="#location">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>
+Directions
+</a>
+<label class="save-toggle">
+<input type="checkbox">
+<span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg></span>
+<span class="sr-only">Save El Terreno Club</span>
+</label>
+</div>
+</div>
+</section>
+
+<div class="layout">
+<div class="layout-main">
+
+<section aria-labelledby="passes-h">
+<div class="section-head">
+<h2 id="passes-h">Member passes</h2>
+<span>Free for verified HAVN members</span>
+</div>
+<div class="pass-grid">
+<article class="card pass-card">
+<div class="pass-media">
+<img src="assets/terreno-cover.jpg" alt="" loading="lazy" decoding="async" style="object-position: 65% 70%">
+<span class="chip chip-dark">3 months</span>
+</div>
+<div class="pass-body">
+<div class="pass-title"><h3>Lifestyle Integration</h3><span class="price">Free</span></div>
+<p>For crew based in Palma or transitioning between roles.</p>
+<ul class="checklist">
+<li>Long-term access to all club facilities</li>
+<li>A curated community ashore</li>
+<li>Space for wellbeing or a career move</li>
+</ul>
+<div class="pass-foot">
+<span>Next start <strong>Mon 7 Dec</strong></span>
+<a class="btn btn-primary" href="book.html">See dates</a>
+</div>
+</div>
+</article>
+<article class="card pass-card">
+<div class="pass-media">
+<img src="assets/terreno-cover.jpg" alt="" loading="lazy" decoding="async" style="object-position: 5% 20%">
+<span class="chip chip-dark">1 month</span>
+</div>
+<div class="pass-body">
+<div class="pass-title"><h3>Settle &amp; Rebalance</h3><span class="price">Free</span></div>
+<p>A month to land in Palma: padel, pool and a calm base off the boat.</p>
+<ul class="checklist">
+<li>[What's included, from the partner]</li>
+<li>[Second benefit]</li>
+</ul>
+<div class="pass-foot">
+<span>Next start <strong>[date]</strong></span>
+<a class="btn btn-outline" href="book.html">See dates</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+
+<section class="card panel about" aria-labelledby="about-h">
+<h2 id="about-h">About the club</h2>
+<details>
+<summary>
+<span class="lede lede-short">Welcome to Terreno Club, a private sanctuary in the heart of Palma's historic El Terreno district. Designed for those who appreciate the balance between sport, relaxation, and refined social living…</span>
+<span class="lede lede-full">Welcome to Terreno Club, a private sanctuary in the heart of Palma's historic El Terreno district. Designed for those who appreciate the balance between sport, relaxation, and refined social living, Terreno Club offers an exclusive setting where Mediterranean elegance meets contemporary comfort. Members can enjoy padel courts, a vibrant poolside terrace, and a restaurant that blends sophistication with an easy, natural charm. Whether for an early match, a leisurely lunch, or an evening among friends, Terreno Club invites you to slow down and savour life's finer moments.</span>
+<span class="more"></span>
+</summary>
+</details>
+<div class="facilities">
+<span class="chip chip-outline">Padel courts</span>
+<span class="chip chip-outline">Pool terrace</span>
+<span class="chip chip-outline">Restaurant</span>
+</div>
+</section>
+
+<section class="card panel" aria-labelledby="events-h">
+<h2 id="events-h">Events here</h2>
+<p>Nothing scheduled at El Terreno Club right now.</p>
+<div class="event-row">
+<div class="event-date"><small>FEB</small><b>11</b></div>
+<div class="event-info">Nearby in Palma · Food &amp; Dining<strong>Walking Dinner Tour × HAVN</strong>Thu 11 Feb · 19:00–22:00 · Passeig des Born</div>
+<a href="#">View event</a>
+</div>
+<label class="notify">
+<input type="checkbox">
+<span></span>
+</label>
+</section>
+
+<section class="card panel" id="location" aria-labelledby="loc-h">
+<h2 id="loc-h">Location</h2>
+<p>El Terreno, Palma · [street address from partner] · pin position approximate</p>
+<div id="location-map" class="map-box map-loading" role="region" aria-label="Map showing El Terreno Club"></div>
+</section>
+</div>
+
+<aside class="layout-aside" aria-label="Book a pass">
+<div class="card book-card">
+<div class="eyebrow">Next available</div>
+<h2>Lifestyle Integration</h2>
+<p class="sub">3-month pass · Free</p>
+<fieldset class="session-list">
+<legend class="sr-only">Choose a start date</legend>
+<div class="session">
+<input type="radio" name="aside-session" id="a1" checked>
+<label for="a1"><span class="when"><strong>Mon 7 Dec</strong> <span>· 13:00</span></span><span class="spots">10 spots left</span></label>
+</div>
+<div class="session">
+<input type="radio" name="aside-session" id="a2">
+<label for="a2"><span class="when"><strong>Mon 4 Jan</strong> <span>· 13:00</span></span><span class="spots">10 spots left</span></label>
+</div>
+<div class="session">
+<input type="radio" name="aside-session" id="a3">
+<label for="a3"><span class="when"><strong>Mon 1 Feb</strong> <span>· 13:00</span></span><span class="spots">10 spots left</span></label>
+</div>
+</fieldset>
+<a class="btn btn-primary btn-block" href="book.html">Book this date</a>
+<p class="note">New to HAVN? You'll join free in one step and keep this session.</p>
+</div>
+<div class="card panel">
+<h2>Contact the club</h2>
+<p><a href="#">Website</a><br><a href="#">Email</a></p>
+</div>
+</aside>
+</div>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<span class="logo">HAVN</span>
+<nav aria-label="Footer">
+<a href="#">For venues: become a partner</a>
+<a href="#">Contact</a>
+<a href="#">Terms</a>
+<a href="#">Privacy</a>
+</nav>
+</div>
+</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+<script src="map.js" defer></script>
+</body>
+</html>

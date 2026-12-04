@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lifestyle Integration pass · El Terreno Club · HAVN</title>
+<meta name="description" content="Redesign concept for booking a HAVN partner pass.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="concept-bar">Redesign concept by Jenishai · not the live HAVN site</div>
+
+<div class="flow">
+<div class="flow-top">
+<a class="back" href="el-terreno.html" aria-label="Back to El Terreno Club">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+</a>
+<strong>El Terreno Club</strong>
+</div>
+
+<img class="flow-cover" src="assets/terreno-cover.jpg" alt="Aerial view of El Terreno Club's pool terrace and padel courts">
+
+<main class="flow-body">
+<div class="kicker">3-month pass · Free for members</div>
+<h1>Lifestyle Integration</h1>
+<p>For crew based in Palma or transitioning between roles. Not just access: a better way of living ashore.</p>
+<ul class="checklist">
+<li>Long-term access to all club facilities</li>
+<li>A stable base for your time off the yacht</li>
+<li>Deeper connection to a curated community</li>
+<li>Space for wellbeing, projects or a career move</li>
+</ul>
+
+<h2>Choose a start date</h2>
+<p class="hint">Upcoming dates only · Palma time</p>
+<fieldset class="session-list">
+<legend class="sr-only">Start dates</legend>
+<div class="month">DECEMBER 2026</div>
+<div class="session">
+<input type="radio" name="session" id="s1" checked>
+<label for="s1"><span class="when"><strong>Mon 7 Dec</strong> <span>· 13:00</span></span><span class="spots">10 spots left</span></label>
+</div>
+<div class="month">JANUARY 2027</div>
+<div class="session">
+<input type="radio" name="session" id="s2">
+<label for="s2"><span class="when"><strong>Mon 4 Jan</strong> <span>· 13:00</span></span><span class="spots">10 spots left</span></label>
+</div>
+<div class="month">FEBRUARY 2027</div>
+<div class="session">
+<input type="radio" name="session" id="s3">
+<label for="s3"><span class="when"><strong>Mon 1 Feb</strong> <span>· 13:00</span></span><span class="spots">10 spots left</span></label>
+</div>
+<div class="month">MARCH 2027</div>
+<div class="session">
+<input type="radio" name="session" id="s4">
+<label for="s4"><span class="when"><strong>Mon 1 Mar</strong> <span>· 13:00</span></span><span class="spots">10 spots left</span></label>
+</div>
+<div class="month">APRIL 2027</div>
+<div class="session">
+<input type="radio" name="session" id="s5">
+<label for="s5"><span class="when"><strong>Mon 5 Apr</strong> <span>· 14:00</span></span><span class="spots">10 spots left</span></label>
+</div>
+</fieldset>
+</main>
+
+<div class="flow-bar">
+<a class="btn btn-primary btn-block" href="#join">Book <span class="pick pick-1">Mon 7 Dec · 13:00</span><span class="pick pick-2">Mon 4 Jan · 13:00</span><span class="pick pick-3">Mon 1 Feb · 13:00</span><span class="pick pick-4">Mon 1 Mar · 13:00</span><span class="pick pick-5">Mon 5 Apr · 14:00</span></a>
+</div>
+
+<section class="sheet" id="join" aria-labelledby="join-h">
+<div class="sheet-panel">
+<div class="sheet-handle"></div>
+<div class="sheet-head">
+<h2 id="join-h">Join HAVN free to book</h2>
+<a class="close" href="#" aria-label="Close">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+</a>
+</div>
+<div class="summary">
+<img src="assets/terreno-logo.png" alt="">
+<div><strong>Lifestyle Integration</strong><br><span class="where">El Terreno Club · <span class="pick pick-1">Mon 7 Dec · 13:00</span><span class="pick pick-2">Mon 4 Jan · 13:00</span><span class="pick pick-3">Mon 1 Feb · 13:00</span><span class="pick pick-4">Mon 1 Mar · 13:00</span><span class="pick pick-5">Mon 5 Apr · 14:00</span></span></div>
+</div>
+<fieldset class="roles">
+<legend>I am a…</legend>
+<div class="role">
+<input type="radio" name="role" id="r1" checked>
+<label for="r1"><b>Crew member</b><span>You work on board a yacht</span></label>
+</div>
+<div class="role">
+<input type="radio" name="role" id="r2">
+<label for="r2"><b>Community member</b><span>You work in the maritime industry ashore</span></label>
+</div>
+</fieldset>
+<div class="field">
+<label for="first-name">First name</label>
+<input id="first-name" type="text" autocomplete="given-name" placeholder="Your first name">
+</div>
+<div class="field">
+<label for="email">Email</label>
+<input id="email" type="email" autocomplete="email" placeholder="you@example.com">
+</div>
+<p class="small">HAVN is for the maritime community. After you confirm your email, we'll ask for proof of your role. Checks take [time from HAVN].</p>
+<a class="btn btn-primary btn-block" href="#done">Continue with email</a>
+<p class="small center">Already a member? <a href="#">Log in</a> · Run a venue? <a href="#">Become a partner</a></p>
+</div>
+</section>
+
+<section class="done" id="done" aria-labelledby="done-h">
+<div class="done-loading" role="status">Holding your place…</div>
+<div class="done-inner">
+<div class="done-icon">
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0e7c78" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>
+</div>
+<h1 id="done-h">Your place is held</h1>
+<p>We're holding <strong><span class="pick pick-1">Mon 7 Dec · 13:00</span><span class="pick pick-2">Mon 4 Jan · 13:00</span><span class="pick pick-3">Mon 1 Feb · 13:00</span><span class="pick pick-4">Mon 1 Mar · 13:00</span><span class="pick pick-5">Mon 5 Apr · 14:00</span></strong> at El Terreno Club for you. Confirm your email, then we'll verify your membership and send your digital pass.</p>
+<ol class="steps">
+<li>Confirm your email</li>
+<li>Verify your role</li>
+<li>Get your digital pass</li>
+</ol>
+<a class="btn btn-ghost btn-block" href="#done">Add to calendar</a>
+<a class="btn btn-block" href="el-terreno.html" style="color: var(--teal-dark)">Back to El Terreno Club</a>
+</div>
+</section>
+</div>
+</body>
+</html>

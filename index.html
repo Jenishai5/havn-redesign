@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partners in Palma · HAVN</title>
+<meta name="description" content="Redesign concept for HAVN's partners directory in Palma.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="concept-bar">Redesign concept by Jenishai · not the live HAVN site</div>
+
+<header class="site-header">
+<div class="container">
+<a class="logo" href="index.html">HAVN</a>
+<input class="menu-toggle sr-only" type="checkbox" id="menu">
+<label class="menu-button" for="menu" aria-label="Open menu">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</label>
+<nav class="main-nav" aria-label="Main">
+<a href="#">Events</a>
+<a href="book.html">Passes</a>
+<a href="index.html" aria-current="page">Partners</a>
+<a href="#">Community</a>
+</nav>
+<div class="header-actions">
+<a class="port" href="#">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+Palma
+</a>
+<a class="login" href="#">Log in</a>
+<a class="btn btn-primary" href="book.html#join">Join free</a>
+</div>
+</div>
+</header>
+
+<main class="container directory">
+<input type="radio" name="view" id="view-list">
+<input type="radio" name="view" id="view-split" checked>
+<input type="radio" name="cat" id="cat-all" checked>
+<input type="radio" name="cat" id="cat-wellness">
+<input type="radio" name="cat" id="cat-sport">
+<input type="radio" name="cat" id="cat-lifestyle">
+
+<div class="dir-head">
+<div>
+<h1>Partners in Palma</h1>
+<p>6 hand-vetted places for crew: training, recovery and life ashore.</p>
+</div>
+<div class="segmented" role="group" aria-label="View">
+<label for="view-list">List</label>
+<label for="view-split">List + map</label>
+</div>
+</div>
+
+<div class="toolbar">
+<label for="search" class="sr-only">Search partners</label>
+<input id="search" type="search" placeholder="Search partners">
+<div class="filters" role="group" aria-label="Category">
+<label for="cat-all">All <span>6</span></label>
+<label for="cat-wellness">Health &amp; Wellness <span>2</span></label>
+<label for="cat-sport">Sports &amp; Recreation <span>3</span></label>
+<label for="cat-lifestyle">Lifestyle <span>1</span></label>
+</div>
+</div>
+
+<div class="dir-layout">
+<div class="dir-list">
+
+<article class="card p-card cat-wellness" data-id="terreno">
+<div class="p-logo"><img src="assets/terreno-logo.png" alt="El Terreno Club logo"></div>
+<div class="p-body">
+<div class="p-title"><h2>El Terreno Club</h2><button type="button" class="pin-no" aria-label="Show El Terreno Club on the map">1</button></div>
+<div class="p-meta"><span class="chip">Health &amp; Wellness</span><span>El Terreno, Palma</span></div>
+<p>Private club with padel courts, a pool terrace and a restaurant.</p>
+<div class="p-foot"><span class="good">3 member passes · Free</span><a href="el-terreno.html">View redesigned profile →</a></div>
+</div>
+</article>
+
+<article class="card p-card cat-sport" data-id="padel">
+<div class="p-logo"><img loading="lazy" decoding="async" src="assets/logo-padel.png" alt="Padel Social Palma logo"></div>
+<div class="p-body">
+<div class="p-title"><h2>Padel Social Palma</h2><button type="button" class="pin-no" aria-label="Show Padel Social Palma on the map">2</button></div>
+<div class="p-meta"><span class="chip">Sports &amp; Recreation</span><span>Ponent, Palma</span></div>
+<p>Mallorca-based padel community: social games, tournaments and events.</p>
+<div class="p-foot"><span class="sold">Winter Cup · Sat 5 Dec · Sold out</span><span class="soft">Profile not in demo</span></div>
+</div>
+</article>
+
+<article class="card p-card cat-wellness" data-id="fusion">
+<div class="p-logo"><img loading="lazy" decoding="async" src="assets/logo-fusion.png" alt="Fusion Pilates logo"></div>
+<div class="p-body">
+<div class="p-title"><h2>Fusion Pilates</h2><button type="button" class="pin-no" aria-label="Show Fusion Pilates on the map">3</button></div>
+<div class="p-meta"><span class="chip">Health &amp; Wellness</span><span>Centre, Palma · also Portals</span></div>
+<p>Boutique Reformer Pilates studio for men and women of all ages.</p>
+<div class="p-foot"><span class="soft">[Member offer from partner]</span><span class="soft">Profile not in demo</span></div>
+</div>
+</article>
+
+<article class="card p-card cat-sport" data-id="catalina">
+<div class="p-logo"><img loading="lazy" decoding="async" src="assets/logo-catalina.png" alt="Catalina Bike Rental logo"></div>
+<div class="p-body">
+<div class="p-title"><h2>Catalina Bike Rental</h2><button type="button" class="pin-no" aria-label="Show Catalina Bike Rental on the map">4</button></div>
+<div class="p-meta"><span class="chip">Sports &amp; Recreation</span><span>Centre, Palma</span></div>
+<p>Premium road bike rental and cycling hub in the old town.</p>
+<div class="p-foot"><span class="soft">[Member offer from partner]</span><span class="soft">Profile not in demo</span></div>
+</div>
+</article>
+
+<article class="card p-card cat-lifestyle" data-id="foodtours">
+<div class="p-logo"><img loading="lazy" decoding="async" src="assets/logo-foodtours.png" alt="Food Tours Mallorca logo"></div>
+<div class="p-body">
+<div class="p-title"><h2>Food Tours Mallorca</h2><button type="button" class="pin-no" aria-label="Show Food Tours Mallorca on the map">5</button></div>
+<div class="p-meta"><span class="chip">Lifestyle</span><span>Palma</span></div>
+<p>Locally run food tours: a new restaurant and new people at every stop.</p>
+<div class="p-foot"><span class="good">Walking Dinner Tour · Thu 11 Feb</span><span class="soft">Profile not in demo</span></div>
+</div>
+</article>
+
+<article class="card p-card cat-sport" data-id="hollyday">
+<div class="p-logo"><img loading="lazy" decoding="async" src="assets/logo-hollyday.png" alt="HOLLYDAY running logo"></div>
+<div class="p-body">
+<div class="p-title"><h2>HOLLYDAY running</h2><button type="button" class="pin-no" aria-label="Show HOLLYDAY running on the map">6</button></div>
+<div class="p-meta"><span class="chip">Sports &amp; Recreation</span><span>Centre, Palma</span></div>
+<p>A home for runners to meet, move and train together.</p>
+<div class="p-foot"><span class="soft">[Member offer from partner]</span><span class="soft">Profile not in demo</span></div>
+</div>
+</article>
+</div>
+
+<aside class="dir-map" aria-label="Map of partners">
+<div id="partners-map" class="map-box map-loading"></div>
+<div class="map-note">Pin positions are approximate, based on street addresses.</div>
+</aside>
+</div>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<span class="logo">HAVN</span>
+<nav aria-label="Footer">
+<a href="#">For venues: become a partner</a>
+<a href="#">Contact</a>
+<a href="#">Terms</a>
+<a href="#">Privacy</a>
+</nav>
+</div>
+</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+<script src="map.js" defer></script>
+</body>
+</html>
