@@ -474,3 +474,4 @@ button.pin-no:hover { background: var(--teal); transform: scale(1.1); }
   @view-transition { navigation: none; }
 }
 .dir-map .map-note { top: auto; bottom: 14px; right: auto; max-width: 70%; }
+.leaflet-tile-pane { filter: saturate(0.55) contrast(0.95) brightness(1.03); }

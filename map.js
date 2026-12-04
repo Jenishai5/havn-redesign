@@ -8,8 +8,8 @@
     { id: "hollyday", n: 6, name: "HOLLYDAY running", cat: "cat-sport", area: "Centre, Palma", lat: 39.5727, lng: 2.6456, href: "#" }
   ];
 
-  var TILES = "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png";
-  var ATTRIBUTION = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
+  var TILES = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
+  var ATTRIBUTION = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
 
   function pinIcon(n, active) {
     return L.divIcon({
@@ -28,7 +28,7 @@
 
   function makeMap(el, center, zoom) {
     var map = L.map(el, { scrollWheelZoom: false, zoomControl: true }).setView(center, zoom);
-    var tiles = L.tileLayer(TILES, { attribution: ATTRIBUTION, subdomains: "abcd", maxZoom: 19 }).addTo(map);
+    var tiles = L.tileLayer(TILES, { attribution: ATTRIBUTION, maxZoom: 19 }).addTo(map);
     tiles.once("load", function () {
       el.classList.remove("map-loading");
       el.classList.add("map-ready");

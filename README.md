@@ -22,7 +22,7 @@ This is a concept, not the live HAVN site. Partner names, descriptions, passes a
 
 - HTML and CSS: selections, filters, the mobile menu and the booking steps use `:checked`, `:has()`, `:target` and `<details>`
 - CSS view transitions between pages, loading skeletons and reduced-motion support
-- [Leaflet](https://leafletjs.com) with OpenStreetMap / CARTO tiles for the maps (no API key needed)
+- [Leaflet](https://leafletjs.com) with OpenStreetMap tiles for the maps (no API key needed)
 
 ## Run locally
 
